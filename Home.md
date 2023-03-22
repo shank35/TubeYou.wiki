@@ -1,4 +1,4 @@
-### Welcome to the TubeYou wiki!
+Welcome to the TubeYou wiki!
 
 # TubeYou Design Documents
 
