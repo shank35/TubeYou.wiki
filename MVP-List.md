@@ -24,14 +24,15 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users are able to use a search bar to look for videos
 * Search is based on the title of the video, or uploader
 # Feature 7: Production README
-# Bonus: Number of plays
+# Bonus Feature 8: Number of plays
 * Videos display the number of times they have been played
 * Both logged-in and demo users will count toward views
-# Bonus Feature 8: Upvotes and downvotes for comments on videos
+# Bonus Feature 9: Upvotes and downvotes for comments on videos
 * Logged-in users are able to upvote and downvote specific comments on specific videos
 * Each comment shows the number of upvotes and downvotes on specific videos
-# Bonus Feature 9: Channels and Subscriptions
+# Bonus Feature 10: Channels
 * Logged-in users have their own channel where all their uploaded videos are kept
 * Logged-in users can edit their Channel homepage
-* Logged-in users can subscribe to other users
+# Bonus Feature 10: Subscriptions
+* Logged-in users can subscribe to other channels
 * Users can see who they are subscribed to, and who is subscribed to them on their channel
