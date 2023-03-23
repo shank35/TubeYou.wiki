@@ -6,7 +6,7 @@ Welcome to the TubeYou wiki!
 ## [TubeYou Live Demo](li)
 
 ### Please browse the following links:
-* [Feature List](https://github.com/shank35/TubeYou/wiki/MVP-List)
+* [Feature List](https://github.com/shank35/TubeYou/wiki/Feature-List)
 * [Database Schema](https://github.com/shank35/TubeYou/wiki/Database-Schema)
 * [Sample State](https://github.com/shank35/TubeYou/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/shank35/TubeYou/wiki/Frontend-Routes)
