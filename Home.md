@@ -9,5 +9,5 @@ Welcome to the TubeYou wiki!
 * [Feature List](https://github.com/shank35/TubeYou/wiki/Feature-List)
 * [Database Schema](https://github.com/shank35/TubeYou/wiki/Database-Schema)
 * [Sample State](https://github.com/shank35/TubeYou/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/shank35/TubeYou/wiki/Frontend-Routes)
+* [Frontend Routes and Components](https://github.com/shank35/TubeYou/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/shank35/TubeYou/wiki/Bankend-Routes)
