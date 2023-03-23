@@ -9,3 +9,4 @@ Welcome to the TubeYou wiki!
 * [MVP List](https://github.com/shank35/TubeYou/wiki/MVP-List)
 * [Database Schema](https://github.com/shank35/TubeYou/wiki/Database-Schema)
 * [Frontend Routes](https://github.com/shank35/TubeYou/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/shank35/TubeYou/wiki/Bankend-Routes)
