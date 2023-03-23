@@ -16,3 +16,18 @@
 * has_many uploaded_videos
 * has_many comments
 * has_many likes
+
+## `videos`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| title       | string    | not null                  |
+| body        | string    |                           |
+| uploader_id | integer   | not null, indexed         |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+* `uploader_id` references `users`
+* index on `uploader_id`
+* has_many comments
+* has_many likes
+* belongs_to uploader
