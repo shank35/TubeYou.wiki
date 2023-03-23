@@ -31,6 +31,6 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 ## Bonus Feature 10: Channels
 * Logged-in users have their own channel where all their uploaded videos are kept
 * Logged-in users can edit their Channel homepage
-## Bonus Feature 10: Subscriptions
+## Bonus Feature 11: Subscriptions
 * Logged-in users can subscribe to other channels
 * Users can see who they are subscribed to, and who is subscribed to them on their channel
