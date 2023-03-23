@@ -9,27 +9,27 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users can create accounts, and be able to sign in and sign out.
 * Users can access the site without logging in using a demo login.
 * Users cannot access certain features when not logged in such as commenting, liking videos, etc.
-# Feature 3: Video upload and playback
+## Feature 3: Video upload and playback
 * Logged-in users can upload, edit, and remove their own videos.
 * Users can view a list of videos on the homepage
-# Feature 4: Comments
+## Feature 4: Comments
 * Logged-in users are able to comment on videos
-# Bonus Feature 5: Likes and dislikes for videos
+## Bonus Feature 5: Likes and dislikes for videos
 * Logged-in users can like and dislike videos
 * Videos show how many likes and dislikes it has
-# Bonus Feature 6: Search
+## Bonus Feature 6: Search
 * Users are able to use a search bar to look for videos
 * Search is based on the title of the video, or uploader
-# Feature 7: Production README
-# Bonus Feature 8: Number of plays
+## Feature 7: Production README
+## Bonus Feature 8: Number of plays
 * Videos display the number of times they have been played
 * Both logged-in and demo users will count toward views
-# Bonus Feature 9: Upvotes and downvotes for comments on videos
+## Bonus Feature 9: Upvotes and downvotes for comments on videos
 * Logged-in users are able to upvote and downvote specific comments on specific videos
 * Each comment shows the number of upvotes and downvotes on specific videos
-# Bonus Feature 10: Channels
+## Bonus Feature 10: Channels
 * Logged-in users have their own channel where all their uploaded videos are kept
 * Logged-in users can edit their Channel homepage
-# Bonus Feature 10: Subscriptions
+## Bonus Feature 10: Subscriptions
 * Logged-in users can subscribe to other channels
 * Users can see who they are subscribed to, and who is subscribed to them on their channel
