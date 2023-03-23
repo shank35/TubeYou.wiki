@@ -6,9 +6,9 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 
 ## Feature 1: Hosting on Render (0.5 days)
 ## Feature 2: New account creation, login, user authentication, and guest/demo login. (2 days)
-+ Users can create accounts, and be able to sign in and sign out.
-+ Users can access the site without logging in using a demo login.
-+ Users cannot access certain features when not logged in such as commenting, liking videos, etc.
+* Users can create accounts, and be able to sign in and sign out.
+* Users can access the site without logging in using a demo login.
+* Users cannot access certain features when not logged in such as commenting, liking videos, etc.
 ## Feature 3: Video upload and playback (2 days)
 * Logged-in users can upload, edit, and remove their own videos.
 * Users can view a list of videos on the homepage
