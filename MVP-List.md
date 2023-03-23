@@ -21,6 +21,7 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users are able to use a search bar to look for videos
 * Search is based on the title of the video, or uploader
 ## Feature 7: Production README
+* README for TubeYou
 ## Bonus Feature 8: Number of plays
 * Videos display the number of times they have been played
 * Both logged-in and demo users will count toward views
