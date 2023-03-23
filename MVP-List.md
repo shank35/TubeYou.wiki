@@ -14,10 +14,10 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users can view a list of videos on the homepage
 ## Feature 4: Comments
 * Logged-in users are able to comment on videos
-## Bonus Feature 5: Likes and dislikes for videos
+## Feature 5: Likes and dislikes for videos
 * Logged-in users can like and dislike videos
 * Videos show how many likes and dislikes it has
-## Bonus Feature 6: Search
+## Feature 6: Search
 * Users are able to use a search bar to look for videos
 * Search is based on the title of the video, or uploader
 ## Feature 7: Production README
