@@ -22,30 +22,33 @@
 |-------------|-----------|-----------------------------|
 | `id`          | integer   | not null, primary key     |
 | `title`       | string    | not null                  |
-| `body`        | string    |                           |
-| `uploader_id` | integer   | not null, indexed         |
+| `description` | string    |                           |
+| `length`      | string    |                           |
+| `user_id`     | integer   | not null, indexed         |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
-* `uploader_id` references `users`
-* index on `uploader_id`
+* `user_id` references `users`
+* index on `user_id`
 * `has_many comments`
 * `has_many likes`
-* `belongs_to uploader`
+* `belongs_to user`
 
 ## `likes`
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`               | integer   | not null, primary key          |
-| `liker_id`         | integer   | not null, indexed, foreign key |
-| `created_at`       | datetime  | not null                       |
-| `updated_at`       | datetime  | not null                       |
+| column name      | data type | details                                  |
+|------------------|-----------|------------------------------------------|
+| `id`               | integer   | not null, primary key                  |
+| `liker_id`         | integer   | not null, indexed, unique, foreign key |
+| `video_id`         | integer   | not null, indexed, unique, foreign key |
+| `created_at`       | datetime  | not null                               |
+| `updated_at`       | datetime  | not null                               |
 * `liker_id` references `users`
-* index on `liker_id, unique: true`
+* `video_id` references `videos`
+* index on `liker_id and video_id`
 * `belongs_to liker`
 
 ## `comments`
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
+| column name       | data type | details                          |
+|-------------------|-----------|----------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `content`           | string    | not null                       |
 | `video_id`          | integer   | not null, indexed, foreign key |
@@ -59,3 +62,4 @@
 * `has_many likes`
 * `has_many replied_comments`
 * `belongs_to author`
+* `belongs_to video`
