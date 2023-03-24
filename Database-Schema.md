@@ -1,8 +1,8 @@
 # Postgres Database Schema
 
 ## `users`
-| column name     | data type | details                     |
-|-----------------|-----------|-----------------------------|
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
@@ -18,15 +18,15 @@
 * `has_many likes`
 
 ## `videos`
-| column name | data type | details                     |
-|-------------|-----------|-----------------------------|
-| `id`          | integer   | not null, primary key     |
-| `title`       | string    | not null                  |
-| `description` | string    |                           |
-| `length`      | string    |                           |
-| `user_id`     | integer   | not null, indexed         |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| column name | data type | details                |
+|-------------|-----------|------------------------|
+| `id`          | integer   | not null, primary key|
+| `title`       | string    | not null             |
+| `description` | string    |                      |
+| `length`      | string    |                      |
+| `user_id`     | integer   | not null, indexed    |
+| `created_at`  | datetime  | not null             |
+| `updated_at`  | datetime  | not null             |
 * `user_id` references `users`
 * index on `user_id`
 * `has_many comments`
