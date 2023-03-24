@@ -43,7 +43,8 @@
 | `updated_at`       | datetime  | not null                               |
 * `liker_id` references `users`
 * `video_id` references `videos`
-* index on `liker_id and video_id`
+* index on `liker_id, unique:true`
+* index on `video_id, unique:true`
 * `belongs_to liker`
 
 ## `comments`
