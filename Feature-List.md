@@ -7,10 +7,10 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users can create accounts, and be able to sign in and sign out.
 * Users can access the site without logging in using a demo login.
 * Users cannot access certain features when not logged in such as commenting, liking videos, etc.
-## Feature 3: Video upload and playback (2 days)
+## Feature 3: Video upload and playback (3 days)
 * Logged-in users can upload, edit, and remove their own videos.
 * Users can view a list of videos on the homepage
-## Feature 4: Comments (1 day)
+## Feature 4: Comments (2 day)
 * Logged-in users are able to comment on videos
 ## Feature 5: Likes and dislikes for videos (2 days)
 * Logged-in users can like and dislike videos
