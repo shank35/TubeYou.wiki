@@ -3,7 +3,7 @@ Welcome to the TubeYou wiki!
 # TubeYou Design Documents
 
 ***
-## [TubeYou Live Demo](li)
+## [TubeYou Live Demo](li) Not working yet
 
 ### Please browse the following links:
 * [Feature List](https://github.com/shank35/TubeYou/wiki/Feature-List)
