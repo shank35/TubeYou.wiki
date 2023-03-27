@@ -1,4 +1,4 @@
-```js
+``` js
 {
    entities: {
       users: {
@@ -25,7 +25,7 @@
             body: "this is my new TubeYou channel. please subscribe",
             uploaderId: 1,
             videoUrl: "<url>",
-            likerIds: [1]
+            likerIds: [1],
             dislikerIds: [2, 3],
             commentIds: [1, 2, 3],
 
@@ -63,7 +63,7 @@
       modal: true/false,
    },
    errors: {
-      session: ["Incorrect username/password combination"],
+      login: ["Incorrect username/password combination"],
       video: [],
    },
    session: { currentUserId: 1 }
