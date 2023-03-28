@@ -11,8 +11,7 @@
   * `CommentsIndex`
     * `CommentIndexItem`
 * `/users/:userId`
-  * `UserShow`
-    * `UserComponent`
-    * `VideosIndex`
-      * `VideosIndexItem`
+  * `UserComponent`
+  * `VideosIndex`
+    * `VideosIndexItem`
 
