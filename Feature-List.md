@@ -12,6 +12,7 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 * Users can view a list of videos on the homepage
 ## Feature 4: Comments (2 day)
 * Logged-in users are able to comment on videos
+* Logged-in users are able to edit and delete comments
 ## Feature 5: Likes and dislikes for videos (2 days)
 * Logged-in users can like and dislike videos
 * Videos show how many likes and dislikes it has
