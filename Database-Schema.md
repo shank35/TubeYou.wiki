@@ -18,12 +18,12 @@
 * `has_many likes`
 
 ## `videos`
-| column name | data type | details                |
-|-------------|-----------|------------------------|
+| column name | data type   | details              |
+|-------------|-------------|----------------------|
 | `id`          | integer   | not null, primary key|
 | `title`       | string    | not null             |
-| `description` | string    |                      |
-| `length`      | string    |                      |
+| `description` | text.     |                      |
+| `length`      | integer   |                      |
 | `user_id`     | integer   | not null, indexed    |
 | `created_at`  | datetime  | not null             |
 | `updated_at`  | datetime  | not null             |
@@ -48,10 +48,10 @@
 * `belongs_to liker`
 
 ## `comments`
-| column name       | data type | details                          |
-|-------------------|-----------|----------------------------------|
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
-| `content`           | string    | not null                       |
+| `content`           | text      | not null                       |
 | `video_id`          | integer   | not null, indexed, foreign key |
 | `author_id`         | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
