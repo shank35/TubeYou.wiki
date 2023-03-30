@@ -1,17 +1,23 @@
 # Frontend Routes
 * `/`
-  * `NavBar`
-  * `SideBar`
+  * `Splash`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/videos/:videoId`
-  * `VideoShow`
-  * `CommentsIndex`
-    * `CommentIndexItem`
 * `/users/:userId`
   * `UserComponent`
   * `VideosIndex`
     * `VideosIndexItem`
-
+* `/videos/new`
+  * `Video form`
+* `/videos/:videoId`
+  * `VideoShow`
+* `/videos/:videoId/edit`
+  * `Video form`
+* `/comments/new`
+  * `Comment form`
+* `/comments/:commentId`
+  * `CommentShow`
+* `/comments/:commentId/edit`
+  * `Comment form`
