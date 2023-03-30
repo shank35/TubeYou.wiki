@@ -22,13 +22,13 @@
 * `DELETE /api/videos/:id` - deletes a video
 
 ### `comments`
-* `GET /api/videos/:video_id/comments` - returns comments relative to the video
-* `POST /api/videos/:video_id/comments` - creates a comment on a specific video
+* `GET /api/comments` - returns comments relative to the video
+* `POST /api/comments` - creates a comment on a specific video
 * `DELETE /api/comments/:id` - deletes a comment
 * `PATCH /api/comments/:id` - edits a comment
 
 ### `likes`
-* `POST /api/videos/:video_id/like` - likes a video
-* `POST /api/videos/:video_id/unlike` - unlikes a video
-* `POST /api/videos/:video_id/dislike` - dislikes a video
-* `POST /api/videos/:video_id/undislike` - undislike a video
+* `POST /api/likes` - likes a video
+* `POST /api/unlikes` - unlikes a video
+* `POST /api/dislikes` - dislikes a video
+* `POST /api/undislikes` - undislike a video
