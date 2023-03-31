@@ -24,11 +24,11 @@
 ### `comments`
 * `GET /api/comments` - returns comments relative to the video
 * `POST /api/comments` - creates a comment on a specific video
-* `DELETE /api/comments/:id` - deletes a comment
-* `PATCH /api/comments/:id` - edits a comment
+* `DELETE /api/comments/:commentId` - deletes a comment from a specific video
+* `PATCH /api/comments/:commentId` - edits a comment from a specific video
 
 ### `likes`
-* `POST /api/likes/:likeId` - likes a video
-* `DELETE /api/unlikes/:unlikeId` - unlikes a video
-* `POST /api/dislikes/:dislikeId` - dislikes a video
-* `DELETE /api/undislikes/:undislikeId` - undislike a video
+* `POST /api/likes/:likeId` - likes a specific video
+* `DELETE /api/unlikes/:likeId` - remove a like from a specific video
+* `POST /api/dislikes/:dislikeId` - dislikes a specific video
+* `DELETE /api/undislikes/:dislikeId` - remove a dislike from a specific video
