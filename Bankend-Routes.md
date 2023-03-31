@@ -5,7 +5,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/:id` - returns the user information
+* `GET /api/users/:userId` - returns the user information
 * `POST /api/users` - sign up
 
 ### `session`
@@ -15,11 +15,11 @@
 
 ### `videos`
 * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
-* `GET /api/users/:id/videos` - returns videos uploaded by a user
-* `GET /api/videos/:id` - returns a video
+* `GET /api/users/:videoId/videos` - returns videos uploaded by a user
+* `GET /api/videos/:videoId` - returns a video
 * `POST /api/videos` - creates a video
-* `PATCH /api/videos/:id` - edits a video
-* `DELETE /api/videos/:id` - deletes a video
+* `PATCH /api/videos/:videoId` - edits a video
+* `DELETE /api/videos/:videoId` - deletes a video
 
 ### `comments`
 * `GET /api/comments` - returns comments relative to the video
@@ -28,7 +28,7 @@
 * `PATCH /api/comments/:id` - edits a comment
 
 ### `likes`
-* `POST /api/likes` - likes a video
-* `POST /api/unlikes` - unlikes a video
-* `POST /api/dislikes` - dislikes a video
-* `POST /api/undislikes` - undislike a video
+* `POST /api/likes/:likeId` - likes a video
+* `DELETE /api/unlikes/:unlikeId` - unlikes a video
+* `POST /api/dislikes/:dislikeId` - dislikes a video
+* `DELETE /api/undislikes/:undislikeId` - undislike a video
