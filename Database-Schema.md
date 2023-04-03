@@ -18,12 +18,11 @@
 * `has_many likes`
 
 ## `videos`
-| column name | data type   | details              |
-|-------------|-------------|----------------------|
+| column name   | data type   | details            |
+|---------------|-------------|--------------------|
 | `id`          | integer   | not null, primary key|
 | `title`       | string    | not null             |
 | `description` | text.     |                      |
-| `length`      | integer   |                      |
 | `user_id`     | integer   | not null, indexed    |
 | `created_at`  | datetime  | not null             |
 | `updated_at`  | datetime  | not null             |
@@ -34,8 +33,8 @@
 * `belongs_to user`
 
 ## `likes`
-| column name      | data type | details                                  |
-|------------------|-----------|------------------------------------------|
+| column name        | data type | details                                |
+|--------------------|-----------|----------------------------------------|
 | `id`               | integer   | not null, primary key                  |
 | `liker_id`         | integer   | not null, indexed, unique, foreign key |
 | `video_id`         | integer   | not null, indexed, unique, foreign key |
@@ -64,3 +63,12 @@
 * `has_many replied_comments`
 * `belongs_to author`
 * `belongs_to video`
+
+## `views`
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `video_id`          | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+* `video_id` references `videos`
