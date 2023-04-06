@@ -16,7 +16,7 @@
 ### `videos`
 * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
 * `GET /api/videos/:videoId` - returns a video
-* `POST /api/videos` - creates a video
+* `POST /api/videos/new` - creates a video
 * `PATCH /api/videos/:videoId` - edits a video
 * `DELETE /api/videos/:videoId` - deletes a video
 
