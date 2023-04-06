@@ -20,13 +20,13 @@
 * `has_many likes`
 
 ## `videos`
-| column name   | data type   | details            |
-|---------------|-------------|--------------------|
+| column name   | data type | details              |
+|---------------|-----------|----------------------|
 | `id`          | integer   | not null, primary key|
 | `title`       | string    | not null             |
 | `description` | text      |                      |
-| `views`       | integer   | not null             |
-| `likes`       | integer   | not null             |
+| `views`       | integer   |                      |
+| `likes`       | integer   |                      |
 | `user_id`     | integer   | not null, indexed    |
 | `created_at`  | datetime  | not null             |
 | `updated_at`  | datetime  | not null             |
