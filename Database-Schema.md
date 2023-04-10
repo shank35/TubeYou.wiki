@@ -56,6 +56,8 @@
 | `id`                | integer   | not null, primary key          |
 | `content`           | text      | not null                       |
 | `video_id`          | integer   | not null, indexed, foreign key |
+| `author_id`         | bigint    | not null, indexed, foreign key |
+| `parent_comment_id` | bigint    | indexed, foreign key           |
 | `author_id`         | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
@@ -64,9 +66,13 @@
 * index on `video_id`
 * index on `author_id`
 * `has_many likes`
-* `has_many replied_comments`
+* `has_many replies`
 * `belongs_to author`
 * `belongs_to video`
+* `belongs_to author`
+* `belongs_to parent_comment
+
+
 
 ## `views`
 | column name         | data type | details                        |
