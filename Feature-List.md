@@ -21,9 +21,9 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 ## Feature 5: Likes and dislikes for videos (2 days)
 * Users will be able to like and dislike videos by either clicking the thumbs-up or thumbs-down button.
 * The number of likes or dislikes will be displayed next to the buttons.
-## Feature 6: Channels
-* Users will have their own channel where all their uploaded videos are kept.
-* Users will have the ability to personalize their channel according to their preferences.
+## Feature 6: Search (3 days)
+* Users will be able to search for videos by entering keywords in the search bar.
+* The search will look for matches in the video title, description, and uploader.
 ## Feature 7: Production README (0.5 days)
 * README for TubeYou
 ## Bonus Feature 8: Number of plays
@@ -32,9 +32,9 @@ TubeYou, a YouTube clone, is a video-sharing platform where users can watch, com
 ## Bonus Feature 9: Upvotes and downvotes for comments on videos
 * Logged-in users can upvote and downvote specific comments on specific videos.
 * Each comment shows the number of upvotes and downvotes on specific videos.
-## Bonus Feature 10: Search (3 days)
-* Users will be able to search for videos by entering keywords in the search bar.
-* The search will look for matches in the video title, description, and uploader.
+## Bonus Feature 10: Channels
+* Users will have their own channel where all their uploaded videos are kept.
+* Users will have the ability to personalize their channel according to their preferences.
 ## Bonus Feature 11: Subscriptions
 * Users will be able to subscribe to other channels by clicking on the "subscribe" button.
 * Users will be able to see a list of channels that they are subscribed to.
